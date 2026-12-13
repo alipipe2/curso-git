@@ -1,0 +1,14 @@
+##  Uso de Git desde la termianl
+
+#### Se ejecutaron los siguientes comandos:
+-  **mkdir curso -git** (crea una carpeta)
+-  **ls**  (muestra archivos y carpetas)
+-  **cd curso-git** (entra en una carpeta)
+-  **pwd**  (muestra la ubicación actual en carpeta)
+-  **git init** (crea un repositorio en Git)
+-  **git status** (consulta estado del repositorio)
+-  **git branch -m main** (cambia nombre de rama)
+-  **dir** (muestra directorio y rita de la carpeta actual)
+-  **git rev-parse --show-toplevel** (averigua donde comienza nuestro repositorio git)
+
+**Este último comando indica la carpeta raíz del repositorio.**
