@@ -1,4 +1,4 @@
-CURSO DE GIT Y GITHUB
+##  CURSO DE GIT Y GITHUB
 Hola
 Este es un documento de prácticas.
 Estoy ejercitando las funciones de Git desde Visual Studio Code.
