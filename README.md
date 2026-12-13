@@ -51,3 +51,7 @@ curso-git/
 -  Progreso
 
 Curso en desarrollo. Este repositorio irá incorporando los ejercicios y conocimientos adquiridos durante las clases.
+=======
+# curso-git
+práctica para alumno
+>>>>>>> f9b2f3e1de5ad41c4d5c308f2b7495bfe39195c6
